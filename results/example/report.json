@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "scope": "offline synthetic 80-byte SHA256d; no mining",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "processor": "",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026"
+  },
+  "settings": {
+    "seed": 42,
+    "population": 4,
+    "generations": 3,
+    "batch": 24,
+    "repeats": 3
+  },
+  "search_history": [
+    {
+      "generation": 0,
+      "genome": {
+        "unroll": 64,
+        "inline_rotate": false,
+        "algebraic": false,
+        "preallocate": true
+      },
+      "valid": true,
+      "validation_checks": 90,
+      "median_hashes_per_second": 1880.2233485978745,
+      "samples_hashes_per_second": [
+        2383.146388738839,
+        1876.7571138478402,
+        1880.2233485978745
+      ],
+      "seconds": [
+        0.01007072,
+        0.012788016,
+        0.012764441
+      ]
+    },
+    {
+      "generation": 0,
+      "genome": {
+        "unroll": 1,
+        "inline_rotate": false,
+        "algebraic": true,
+        "preallocate": false
+      },
+      "valid": true,
+      "validation_checks": 90,
+      "median_hashes_per_second": 2316.7279923872316,
+      "samples_hashes_per_second": [
+        2244.1953886273154,
+        2316.7279923872316,
+        2326.292357179704
+      ],
+      "seconds": [
+        0.010694256,
+        0.010359438,
+        0.010316846
+      ]
+    },
+    {
+      "generation": 0,
+      "genome": {
+        "unroll": 1,
+        "inline_rotate": false,
+        "algebraic": false,
+        "preallocate": false
+      },
+      "valid": true,
+      "validation_checks": 90,
+      "median_hashes_per_second": 2551.7741688366496,
+      "samples_hashes_per_second": [
+        2220.9344915013166,
+        2551.7741688366496,
+        2726.4560297619937
+      ],
+      "seconds": [
+        0.010806262,
+        0.009405221,
+        0.008802636
+      ]
+    },
+    {
+      "generation": 0,
+      "genome": {
+        "unroll": 2,
+        "inline_rotate": false,
+        "algebraic": false,
+        "preallocate": false
+      },
+      "valid": true,
+      "validation_checks": 90,
+      "median_hashes_per_second": 2111.8725780561304,
+      "samples_hashes_per_second": [
+        2013.2998588676799,
+        2125.433522018694,
+        2111.8725780561304
+      ],
+      "seconds": [
+        0.011920728,
+        0.011291814,
+        0.011364322
+      ]
+    },
+    {
+      "generation": 1,
+      "genome": {
+        "unroll": 64,
+        "inline_rotate": false,
+        "algebraic": false,
+        "preallocate": false
+      },
+      "valid": true,
+      "validation_checks": 90,
+      "median_hashes_per_second": 1549.2415784680209,
+      "samples_hashes_per_second": [
+        1520.6895516082118,
+        1604.2155576423727,
+        1549.2415784680209
+      ],
+      "seconds": [
+        0.015782314,
+        0.014960583,
+        0.015491451
+      ]
+    },
+    {
+      "generation": 1,
+      "genome": {
+        "unroll": 1,
+        "inline_rotate": false,
+        "algebraic": false,
+        "preallocate": true
+      },
+      "valid": true,
+      "validation_checks": 90,
+      "median_hashes_per_second": 2637.9264579077612,
+      "samples_hashes_per_second": [
+        2657.8476329042865,
+        2637.9264579077612,
+        2557.539306182212
+      ],
+      "seconds": [
+        0.009029863,
+        0.009098055,
+        0.00938402
+      ]
+    },
+    {
+      "generation": 2,
+      "genome": {
+        "unroll": 1,
+        "inline_rotate": true,
+        "algebraic": false,
+        "preallocate": true
+      },
+      "valid": true,
+      "validation_checks": 90,
+      "median_hashes_per_second": 1869.0053114794696,
+      "samples_hashes_per_second": [
+        1700.944236669381,
+        1869.0053114794696,
+        1876.2061953735724
+      ],
+      "seconds": [
+        0.01410981,
+        0.012841055,
+        0.012791771
+      ]
+    },
+    {
+      "generation": 2,
+      "genome": {
+        "unroll": 16,
+        "inline_rotate": true,
+        "algebraic": true,
+        "preallocate": true
+      },
+      "valid": true,
+      "validation_checks": 90,
+      "median_hashes_per_second": 2267.851177936076,
+      "samples_hashes_per_second": [
+        2054.1708827097527,
+        2659.4757397636504,
+        2267.851177936076
+      ],
+      "seconds": [
+        0.011683546,
+        0.009024335,
+        0.010582705
+      ]
+    }
+  ],
+  "winner": {
+    "unroll": 1,
+    "inline_rotate": false,
+    "algebraic": false,
+    "preallocate": true
+  },
+  "holdout_validation_checks": 170,
+  "holdout": {
+    "generated_winner": {
+      "median_hashes_per_second": 2171.7101543330346,
+      "samples_hashes_per_second": [
+        2290.099881513572,
+        1870.2183776073769,
+        2171.7101543330346,
+        2333.136393938414,
+        2114.0580566587378,
+        2254.6633836888914,
+        1648.6393393132803
+      ],
+      "min": 1648.6393393132803,
+      "max": 2333.136393938414
+    },
+    "generated_baseline": {
+      "median_hashes_per_second": 2102.6661807171495,
+      "samples_hashes_per_second": [
+        2551.273623697505,
+        1938.497374567811,
+        2308.0134877423206,
+        2102.6661807171495,
+        2556.9248716876505,
+        1419.594437248218,
+        1721.0921419665801
+      ],
+      "min": 1419.594437248218,
+      "max": 2556.9248716876505
+    },
+    "hashlib": {
+      "median_hashes_per_second": 1754674.562702199,
+      "samples_hashes_per_second": [
+        1763053.0201465539,
+        1753392.632098044,
+        1770858.3128885282,
+        1732132.869025495,
+        1761435.5699895415,
+        1754674.562702199,
+        889877.6418242492
+      ],
+      "min": 889877.6418242492,
+      "max": 1770858.3128885282
+    }
+  },
+  "speedup_vs_generated_baseline": 1.0328363932654,
+  "speedup_vs_hashlib": 0.001237671190142861,
+  "energy_measurement": null,
+  "interpretation": "Exploratory local observation, not proof of optimization, cryptographic weakness, or ASIC advantage.",
+  "winner_source_sha256": "8d8d991649d16a363dceda14c90cb408b85498f4f5160dd85bb190134ee1ac98"
+}

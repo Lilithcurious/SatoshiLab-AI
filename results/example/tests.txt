@@ -1,0 +1,13 @@
+test_all_48_genomes (test_lab.TestSHA.test_all_48_genomes) ... ok
+test_bad_double_rejected (test_lab.TestSHA.test_bad_double_rejected) ... ok
+test_bad_genome (test_lab.TestSHA.test_bad_genome) ... ok
+test_bad_implementation_rejected (test_lab.TestSHA.test_bad_implementation_rejected) ... ok
+test_bounds (test_lab.TestSHA.test_bounds) ... ok
+test_end_to_end (test_lab.TestSHA.test_end_to_end) ... ok
+test_large_known_answer (test_lab.TestSHA.test_large_known_answer) ... ok
+test_mutation (test_lab.TestSHA.test_mutation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.302s
+
+OK

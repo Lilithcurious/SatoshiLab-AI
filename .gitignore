@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/*
+!results/example/
+!results/example/report.json
+!results/example/winner.py
+!results/example/tests.txt
